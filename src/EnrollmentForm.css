@@ -1,0 +1,132 @@
+.enrollment-container {
+  width: 900px;
+  background: white;
+  border: 5px solid #D4AF37;
+
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  background: #D4AF37;
+}
+
+.logo-section {
+  width: 180px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  border: 5px solid #D4AF37;
+}
+
+.school-logo {
+  width: 120px;
+  object-fit: contain;
+}
+
+.header-info {
+  flex: 1;
+  padding: 28px 35px;
+  color: white;
+}
+
+.header-info h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header-info p {
+  font-size: 16px;
+  font-style: italic;
+  color: #e4e4e4;
+}
+
+/* BODY */
+
+.form-content {
+  padding: 22px 26px;
+}
+
+.form-row {
+  display: flex;
+  margin-bottom: 18px;
+}
+
+.label {
+  width: 180px;
+  font-weight: bold;
+  color: #17385d;
+  padding-top: 11px;
+  font-size: 18px;
+}
+
+.field-group {
+  flex: 1;
+}
+
+.field-group input,
+.field-group textarea {
+  width: 100%;
+  border: none;
+  background: #dbe4f2;
+  padding: 12px;
+  outline: none;
+  margin-bottom: 4px;
+}
+
+.field-group textarea {
+  resize: none;
+}
+
+.field-group small {
+  display: block;
+  font-style: italic;
+  color: #4d4d4d;
+  margin-bottom: 10px;
+}
+
+/* COLUMNS */
+
+.two-column {
+  display: flex;
+  gap: 16px;
+}
+
+.two-column div {
+  flex: 1;
+}
+
+.three-column {
+  display: flex;
+  gap: 16px;
+}
+
+.three-column div {
+  flex: 1;
+}
+
+/* GENDER */
+
+.gender-row {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  padding-top: 8px;
+}
+
+.gender-row label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1e3558;
+  font-size: 17px;
+}
+
+.gender-row input {
+  width: 18px !important;
+  height: 18px;
+}
